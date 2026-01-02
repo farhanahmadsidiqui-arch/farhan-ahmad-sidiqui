@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced CSS Example</title>
+  <style>
+    /* ===== Global Styles ===== */
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1400&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #111827;
+    }
+
+    header {
+      text-align: center;
+      background-color: rgba(14,165,164,0.9);
+      color: white;
+      padding: 20px;
+      border-bottom: 4px solid #0f766e;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .container {
+      background-color: rgba(255,255,255,0.95);
+      width: 80%;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px 30px;
+      border: 3px solid #e0f2f1;
+      border-radius: 12px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      color: #0f766e;
+      border-bottom: 2px solid #0ea5a4;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+    }
+
+    p {
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    .box {
+      background: #f0fdfa;
+      border: 2px dashed #0ea5a4;
+      margin: 20px 0;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+    }
+
+    footer {
+      text-align: center;
+      background-color: #0f172a;
+      color: white;
+      padding: 15px;
+      border-top: 4px solid #0ea5a4;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Advanced CSS Styling Demo</h1>
+    <p>Understanding Box Model, Backgrounds, Borders, Margins & Padding</p>
+  </header>
+
+  <div class="container">
+    <h2>1. Box Model Example</h2>
+    <p>The <strong>Box Model</strong> includes <b>content</b>, <b>padding</b>, <b>border</b>, and <b>margin</b>. It determines how elements are sized and spaced.</p>
+    
+    <div class="box">
+      <p>This box has:</p>
+      <ul>
+        <li><b>Margin:</b> 20px (space outside the border)</li>
+        <li><b>Border:</b> 2px dashed teal</li>
+        <li><b>Padding:</b> 20px (space inside the border)</li>
+      </ul>
+    </div>
+
+    <h2>2. Background & Borders</h2>
+    <p>The body uses a <b>background image</b> that covers the entire page. Borders and border-radius give shape and definition to elements.</p>
+  </div>
+
+  <footer>
+    <p>© 2025 | Styled with Advanced CSS</p>
+  </footer>
+</body>
+</html>

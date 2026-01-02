@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inline, Internal & External CSS</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style_6.css">
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fa;
+      margin: 20px;
+    }
+    h2 {
+      color: #0ea5a4;
+      text-align: center;
+    }
+    p {
+      color: #333;
+      font-size: 16px;
+    }
+    .internal {
+      background-color: #e0f2f1;
+      padding: 10px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Example of Inline, Internal & External CSS</h2>
+
+  <!-- Inline CSS -->
+  <h3 style="color: blue; text-align:center;">This heading uses Inline CSS</h3>
+
+  <!-- Internal CSS -->
+  <p class="internal">This paragraph uses Internal CSS (defined in the &lt;style&gt; section inside the HTML file).</p>
+
+  <!-- External CSS -->
+  <div class="external">
+    <p>This box uses External CSS (defined in the separate <b>style.css</b> file).</p>
+  </div>
+
+</body>
+</html>

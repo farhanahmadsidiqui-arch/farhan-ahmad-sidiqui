@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors Example</title>
+
+  <style>
+    /* ===== Universal Selector ===== */
+    * {
+      font-family: Arial, sans-serif;
+      box-sizing: border-box;
+    }
+
+    /* ===== Group Selector ===== */
+    h1, h2 {
+      color: #0ea5a4;
+      text-align: center;
+    }
+
+    /* ===== ID Selector ===== */
+    #main {
+      width: 80%;
+      margin: 20px auto;
+      padding: 20px;
+      border: 2px solid #0ea5a4;
+      border-radius: 10px;
+      background-color: #f0fdfa;
+    }
+
+    /* ===== Class Selector ===== */
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    /* ===== Descendant Selector ===== */
+    div p {
+      color: #333;
+      line-height: 1.5;
+    }
+
+    /* Nested descendant styling */
+    div ul li {
+      color: #0f766e;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Demonstration of CSS Selectors</h1>
+
+  <div id="main">
+    <h2>1. Class Selector</h2>
+    <p class="highlight">This paragraph uses a <b>class selector</b> to highlight text with a yellow background.</p>
+
+    <h2>2. ID Selector</h2>
+    <p>The <b>id selector</b> styles this whole box (#main).</p>
+
+    <h2>3. Descendant Selector</h2>
+    <p>All paragraphs inside a <code>div</code> are styled using <b>div p</b>.</p>
+    <ul>
+      <li>This list item is styled using <b>div ul li</b>.</li>
+    </ul>
+  </div>
+
+</body>
+</html>

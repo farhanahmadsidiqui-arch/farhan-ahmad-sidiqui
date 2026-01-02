@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Web Page</title>
+
+  <style>
+    /* ====== Base (Mobile First) ====== */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9fafb;
+    }
+
+    header {
+      background: #0ea5a4;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    nav {
+      background: #134e4a;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+    }
+
+    section {
+      padding: 1.5rem;
+      font-size: 1rem;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    article {
+      background: white;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* ====== Tablet Screen (≥600px) ====== */
+    @media (min-width: 600px) {
+      section {
+        font-size: 1.1rem;
+      }
+
+      .container {
+        flex-direction: row;
+      }
+
+      article {
+        flex: 1;
+      }
+    }
+
+    /* ====== Desktop Screen (≥900px) ====== */
+    @media (min-width: 900px) {
+      header {
+        font-size: 2rem;
+        padding: 2rem;
+      }
+
+      section {
+        max-width: 80%;
+        margin: auto;
+      }
+
+      article {
+        padding: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Responsive Web Page</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="container">
+    <article>
+      <h2>Article 1</h2>
+      <p>This is an example of a flexible layout that adapts to different screen sizes.</p>
+    </article>
+
+    <article>
+      <h2>Article 2</h2>
+      <p>Resize the browser window or open on a phone to see the layout change!</p>
+    </article>
+  </section>
+
+</body>
+</html>

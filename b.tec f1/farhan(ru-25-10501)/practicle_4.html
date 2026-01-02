@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sample Form — Text, Radio, Checkbox, Select, Submit/Reset</title>
+  <style>
+    :root{--card:#ffffff;--muted:#6b7280;--accent:#0ea5a4}
+    body{font-family:system-ui,-apple-system,'Segoe UI'
+    ,Roboto,Arial,sans-serif;background:#f3f6f8;margin:24px;color:#111827}
+    .container{max-width:760px;margin:0 auto}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(4, 73, 210, 0.06)}
+    h1{font-size:1.35rem;margin:0 0 8px}
+    p.lead{margin:0 0 18px;color:var(--muted)}
+
+    form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    fieldset{grid-column:1 / -1;border:1px solid #e6eef2;padding:12px;border-radius:8px}
+    legend{padding:0 8px;font-weight:600}
+
+    label{display:block;font-size:0.95rem;margin-bottom:6px}
+    input[type="text"], input[type="email"], select,
+     textarea{width:100%;padding:10px;border:1px solid #dbe7ea;border-radius:8px;font-size:0.95rem}
+    textarea{min-height:100px;resize:vertical}
+
+    .form-row{display:flex;gap:12px;align-items:center}
+    .form-actions{display:flex;gap:10px;justify-content:flex-end;padding-top:6px}
+
+    .help{font-size:0.85rem;color:var(--muted)}
+    .full{grid-column:1 / -1}
+
+    /* small responsive tweak */
+    @media (max-width:640px){form{grid-template-columns:1fr} .form-actions{justify-content:stretch}}
+
+    button{padding:10px 14px;border-radius:10px;border:0;font-weight:600;cursor:pointer}
+    button[type="submit"]{background:var(--accent);color:#fff}
+    button[type="reset"]{background:#eef2f3;color:#064e4e}
+
+    .inline{display:inline-flex;gap:10px;align-items:center}
+    .checkbox-list{display:flex;flex-direction:column;gap:6px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Registration & Preferences</h1>
+      <p class="lead">A concise form demonstrating text inputs,
+         radio buttons, checkboxes, select menus, and proper buttons.</p>
+
+      <form id="sampleForm" action="#" method="post" novalidate>
+        <!-- Personal details -->
+        <div class="full">
+          <label for="fullname">Full name</label>
+          <input type="text" id="fullname" name="fullname" required placeholder="e.g. Farhan Ahmad" />
+          <p class="help">Enter your full name. This field is required.</p>
+        </div>
+
+        <div>
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+
+        <div>
+          <label for="country">Country</label>
+          <select id="country" name="country" required>
+            <option value="">Choose your country</option>
+            <option>India</option>
+            <option>United States</option>
+            <option>United Kingdom</option>
+            <option>Australia</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <!-- Radio buttons for gender -->
+        <fieldset>
+          <legend>Gender</legend>
+          <div class="form-row">
+            <label class="inline"><input type="radio" name="gender" value="male" required> Male</label>
+            <label class="inline"><input type="radio" name="gender" value="female"> Female</label>
+            <label class="inline"><input type="radio" name="gender" value="other"> Other</label>
+          </div>
+          <p class="help">Pick one option (required).</p>
+        </fieldset>
+
+        <!-- Checkboxes for interests -->
+        <fieldset>
+          <legend>Interests</legend>
+          <div class="checkbox-list">
+            <label><input type="checkbox" name="interests" value="coding"> Coding</label>
+            <label><input type="checkbox" name="interests" value="design"> Design</label>
+            <label><input type="checkbox" name="interests" value="music"> Music</label>
+            <label><input type="checkbox" name="interests" value="sports"> Sports</label>
+          </div>
+          <p class="help">You may select multiple interests.</p>
+        </fieldset>
+
+        <!-- Preferences select with multiple option -->
+        <div>
+          <label for="plan">Choose a plan</label>
+          <select id="plan" name="plan">
+            <option value="free">Free</option>
+            <option value="pro">Pro</option>
+            <option value="enterprise">Enterprise</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="updates">Receive updates</label>
+          <select id="updates" name="updates" multiple size="3" aria-describedby="updatesHelp">
+            <option value="weekly">Weekly newsletter</option>
+            <option value="monthly">Monthly digest</option>
+            <option value="alerts">Important alerts</option>
+          </select>
+          <p id="updatesHelp" class="help">(Hold Ctrl / Cmd to pick multiple)</p>
+        </div>
+
+        <div class="full">
+          <label for="message">Message (optional)</label>
+          <textarea id="message" name="message" placeholder="Write a short message..."></textarea>
+        </div>
+
+        <!-- Actions -->
+        <div class="full form-actions">
+          <button type="reset">Reset</button>
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+
+      <p class="help" style="margin-top:10px;">
+        Accessibility notes: labels are associated with inputs, fieldsets/legends group related controls,
+         and required fields use native HTML validation.</p>
+    </div>
+  </div>
+
+  <script>
+    // Small unobtrusive JS to show form data on submit (for demo only)
+    document.getElementById('sampleForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = new FormData(this);
+      const pairs = [];
+      for (const [k,v] of data.entries()) pairs.push(k+': '+v);
+      alert('Form submitted (demo)\n\n' + pairs.join('\n'));
+    });
+  </script>
+</body>
+</html>

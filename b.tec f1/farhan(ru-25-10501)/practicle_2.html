@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-R">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links, Images, and Lists Demo</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+        }
+        h2 {
+            color: #005a9c; /* A blue color for section headings */
+        }
+        /* This style just puts a light border around our demo images */
+        img {
+            border: 1px solid #ccc;
+            margin: 5px;
+        }
+        /* This ID is used for the internal link below */
+        #list-section {
+            background-color: #f4f4f4;
+            padding: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Demonstration Page</h1>
+    <p>This page shows examples of HTML links, images, and lists.</p>
+
+    <hr>
+
+    <h2>1. HTML Links (The &lt;a&gt; Tag)</h2>
+            <br><li>
+            <a href="https://www.google.com/" target="_blank">Visit Google in a new tab</a>
+        </li>
+        
+        <li>
+            <a href="https://www.youtube.com/" target="_blank">visit youtube in a new tab</a>
+        </li>
+    </ul>
+
+    <hr>
+
+    <h2>2. HTML Images (The &lt;img&gt; Tag)</h2>
+
+    <h3>A. Standard Image</h3>
+    <p>
+    <img src="image.avif" 
+         alt="A 300 by 100 pixel placeholder image" 
+         width="200" 
+         height="100">
+
+    <h3>B. Image as a Link</h3>
+    <a href="https://www.google.com" target="_blank">
+        <img src="image_1.png" 
+             alt="A 150x150 placeholder image that links to Google" 
+             width="150" 
+             height="150">
+    </a>
+    
+    <hr>
+
+    <h2 id="list-section">3. HTML Lists</h2>
+
+    <h3>A. Unordered List (&lt;ul&gt;)</h3>
+   <p>Used for a list of items where the order does not matter (renders with bullet points).</p>
+    <ul>
+        <li>Coffee</li>
+        <li>Tea</li>
+        <li>Milk</li>
+    </ul>
+
+    <h3>B. Ordered List (&lt;ol&gt;)</h3>
+    <p>Used for a list of items where the order does matter (renders with numbers).</p>
+    <ol>
+        <li>First, gather ingredients.</li>
+        <li>Second, mix them together.</li>
+        <li>Third, bake in the oven.</li>
+    </ol>
+</body>
+</html>

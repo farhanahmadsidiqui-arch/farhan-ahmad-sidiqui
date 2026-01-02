@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Div and Span Layout</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9fafb;
+    }
+
+    /* Header Section */
+    .header {
+      background-color: #0ea5a4;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      background-color: #134e4a;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .navbar span {
+      color: white;
+      margin: 0 15px;
+      cursor: pointer;
+    }
+
+    .navbar span:hover {
+      text-decoration: underline;
+    }
+
+    /* Main Layout */
+    .container {
+      display: flex;
+      margin: 20px;
+      gap: 20px;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: #e0f2f1;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .content {
+      flex: 3;
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .footer {
+      background-color: #0ea5a4;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    .highlight {
+      color: #0ea5a4;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>My Web Layout using Div and Span</h1>
+  </div>
+
+  <div class="navbar">
+    <span>Home</span>
+    <span>About</span>
+    <span>Services</span>
+    <span>Contact</span>
+  </div>
+
+  <div class="container">
+    <div class="sidebar">
+      <h3>Sidebar</h3>
+      <p>Links and extra info go here.</p>
+    </div>
+
+    <div class="content">
+      <h2>Welcome!</h2>
+      <p>This page uses <span class="highlight">&lt;div&gt;</span> for layout blocks and <span class="highlight">&lt;span&gt;</span> for inline styling.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>© 2025 My Website | All rights reserved.</p>
+  </div>
+
+</body>
+</html>
