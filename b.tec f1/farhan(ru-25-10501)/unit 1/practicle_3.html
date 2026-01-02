@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Table-based Layout — Merged Cells, Alignment & Caption</title>
+  <style>
+    /* Basic page styling */
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; background:#f4f6f8; margin:24px; }
+    .wrap { max-width: 900px; margin: 0 auto; }
+
+    /* Table as layout */
+    table.layout { width:100%; border-collapse: collapse; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+    table.layout caption { caption-side: top; padding:12px 16px; font-weight:700; text-align:left; font-size:1.05rem; }
+    th, td { border: 1px solid #e0e6ea; padding: 14px; }
+
+    /* Visual styles for regions */
+    .header { background: linear-gradient(90deg,#0ea5a4,#06b6d4); color: #fff; font-size:1.25rem; text-align:left; }
+    .nav { width:180px; background:#f8fafc; vertical-align:top; }
+    .main { vertical-align:top; }
+    .aside { width:160px; background:#f9fafb; text-align:center; }
+    .footer { background:#111827; color:#fff; }
+
+    /* Small helpers */
+    .center { text-align:center; }
+    .right { text-align:right; }
+    .muted { color:#6b7280; font-size:0.95rem; }
+    a { color:#0369a1; text-decoration:none; }
+    ul { margin:0; padding-left:18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Table-based page layout -->
+    <table class="layout">
+      <caption>Example: Table-based page layout with merged cells, alignment and caption</caption>
+
+      <!-- Header spanning all columns (merged cells using colspan) -->
+      <tr>
+        <th class="header" colspan="3">My Site — Using an HTML Table for Layout</th>
+      </tr>
+
+      <!-- Navigation in left column (rowspan to span two rows), Main content and Aside share top row -->
+      <tr>
+        <td class="nav" rowspan="2">
+          <strong>Navigation</strong>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </td>
+
+        <!-- Main content cell demonstrates left alignment and normal flow -->
+        <td class="main">
+          <h2 style="margin-top:0;">Article title</h2>
+          <p class="muted">Left-aligned paragraph text demonstrating normal reading flow inside a table cell.</p>
+          <p><strong>Alignment example:</strong></p>
+          <p style="text-align:justify;">This paragraph is justified so you can see how text behaves when alignment is changed.
+             Use <code>text-align</code> and <code>vertical-align</code> on <code>td</code> or inline to position content.</p>
+        </td>
+
+        <!-- Aside (right column) demonstrates center alignment and vertical centering -->
+        <td class="aside" style="vertical-align:middle;">
+          <div class="center">
+            <strong>Sidebar</strong>
+            <p class="muted">Centered & vertically middle-aligned content</p>
+          </div>
+        </td>
+      </tr>
+
+      <!-- Second row where the nav cell still occupies the left column (because of rowspan) -->
+      <tr>
+        <!-- This cell spans two columns to show colspan used elsewhere -->
+        <td colspan="2">
+          <h3 style="margin:6px 0;">Wide content area (colspan=2)</h3>
+          <p>This cell spans the two right-hand columns. You can put tables, images or forms here.
+             The <code>colspan</code> attribute merges columns; <code>rowspan</code> merges rows.</p>
+          <p class="muted">Example: a small table inside a cell:</p>
+          <table style="width:100%; border-collapse:collapse;"> 
+            <tr><td style="border:1px solid #e6eef2; padding:8px;">Sub-item 1</td>
+                <td style="border:1px solid #e6eef2; padding:8px; text-align:right;">Value A</td></tr>
+            <tr><td style="border:1px solid #e6eef2; padding:8px;">Sub-item 2</td>
+                <td style="border:1px solid #e6eef2; padding:8px; text-align:right;">Value B</td></tr>
+          </table>
+        </td>
+      </tr>
+
+      <!-- Footer row: first cell spans two columns, third column contains a note -->
+      <tr>
+        <td class="footer" colspan="2" style="text-align:left;">
+          <small>© 2025 My Site — footer text aligned left inside a merged cell (colspan=2)</small>
+        </td>
+        <td class="footer center">Status: Online</td>
+      </tr>
+    </table>
+
+    <p style="font-size:0.9rem; color:#374151; margin-top:12px;">
+        Tip: Using tables for full site layout is historic — modern layouts prefer CSS Grid or Flexbox.
+        But tables remain useful for tabular data and for cases where email clients or legacy systems require them.</p>
+  </div>
+</body>
+</html>
